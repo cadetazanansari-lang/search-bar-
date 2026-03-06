@@ -1,0 +1,42 @@
+
+.google{
+    font-size: 100px;
+    color: red;
+    text-transform: capitalize;
+    display: flex;
+    justify-content: center;
+}
+
+.input{
+  height: 50px;
+  width: 900px; 
+background-color: rgb(255, 255, 255);
+display: flex;
+justify-content: flex-end;
+}
+.search{
+height: 20px;
+width: 500px;
+border-radius: 30px;
+
+
+
+}
+
+
+.mike{
+height: 20px;
+width: 20px;
+
+
+
+}
+.button{
+text-decoration: none;
+height: 20px;
+width: 50px;
+color:darkgoldenrod;
+background-color: black;
+
+
+}
